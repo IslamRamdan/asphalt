@@ -39,13 +39,6 @@ Route::prefix('admin')->name('admin.')->group(function () {
     Route::resource('blog', BlogController::class);
 });
 
-Route::get('/large-truck', function () {
-    return view('large-truck');
-})->name('large-truck');
-Route::get('/small-truck', function () {
-    return view('small-truck');
-})->name('small-truck');
-
 
 Route::get('/blog', [BlogController::class, 'indexp'])->name('blog.index');
 Route::get('/blog/{id}', [BlogController::class, 'show'])->name('blog.show');
